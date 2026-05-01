@@ -13,7 +13,6 @@ pip install -r requirements.txt
 
 ```env
 TELEGRAM_BOT_TOKEN=123456:telegram-bot-token
-TRACK_NUMBER=00000000000000
 OZON_COOKIES=session=...; other_cookie=...
 
 # Необязательно: бот сразу будет слать уведомления в этот чат.
@@ -33,5 +32,7 @@ python main.py
 ## Команды
 
 - `/start` - подписаться на обновления.
+- `/track <номер>` - добавить заказ для отслеживания.
 - `/status` - показать текущий статус.
+- `/untrack` - удалить заказ из отслеживания.
 - `/stop` - остановить уведомления для текущего чата.
