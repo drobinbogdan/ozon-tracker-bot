@@ -1,2 +1,37 @@
 # ozon-tracker-bot
-Track Ozon parcels via Telegram with real-time updates.
+Track Ozon parcels via Telegram with `aiogram`.
+
+## Запуск
+
+1. Установи зависимости:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Создай `.env`:
+
+```env
+TELEGRAM_BOT_TOKEN=123456:telegram-bot-token
+TRACK_NUMBER=00000000000000
+OZON_COOKIES=session=...; other_cookie=...
+
+# Необязательно: бот сразу будет слать уведомления в этот чат.
+# Если не указать, открой бота в Telegram и отправь /start.
+TELEGRAM_CHAT_ID=123456789
+
+# Необязательно: интервал проверки, по умолчанию 30 минут.
+CHECK_INTERVAL_SECONDS=1800
+```
+
+3. Запусти бота:
+
+```bash
+python main.py
+```
+
+## Команды
+
+- `/start` - подписаться на обновления.
+- `/status` - показать текущий статус.
+- `/stop` - остановить уведомления для текущего чата.
